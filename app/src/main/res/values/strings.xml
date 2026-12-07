@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Odbojka Master</string>
+    <string name="app_subtitle">Aplikacija za ljubitelje odbojke</string>
+
+    <!-- Navigation Drawer -->
+    <string name="nav_home">Domov</string>
+    <string name="nav_players">Igralci (Položaji)</string>
+    <string name="nav_techniques">Tehnike &amp; Pravila</string>
+    <string name="nav_tournaments">Turnirji &amp; Lige</string>
+    <string name="nav_favorites">Priljubljeno</string>
+    <string name="nav_settings">Nastavitve</string>
+    <string name="nav_share">Deli aplikacijo</string>
+    <string name="nav_about">O aplikaciji</string>
+
+    <!-- Tabs -->
+    <string name="tab_players">Igralci</string>
+    <string name="tab_techniques">Tehnike</string>
+    <string name="tab_tournaments">Turnirji</string>
+
+    <!-- Options Menu -->
+    <string name="action_search">Išči</string>
+    <string name="action_add">Dodaj element</string>
+    <string name="action_toggle_view">Preklopi prikaz (Seznam/Mreža)</string>
+    <string name="action_sort">Razvrsti</string>
+    <string name="action_sort_name_asc">Po nazavu (A-Ž)</string>
+    <string name="action_sort_name_desc">Po nazavu (Ž-A)</string>
+    <string name="action_sort_rating">Po oceni/zahtevnosti</string>
+    <string name="action_settings">Nastavitve</string>
+    <string name="action_about">O aplikaciji</string>
+
+    <!-- Context Menu -->
+    <string name="context_edit">Uredi</string>
+    <string name="context_share">Deli</string>
+    <string name="context_delete">Izbriši</string>
+    <string name="context_favorite">Priljubljeno</string>
+    <string name="context_copy">Kopiraj besedilo</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome_title">Dobrodošli v Odbojka Master!</string>
+    <string name="home_welcome_desc">Raziščite igralne položaje, vrhunske odbojkarske tehnike in svetovno znane turnirje. Uporabite navigacijo za raziskovanje vseh kategorij ali dodajte svoje odbojkarske zapise.</string>
+    <string name="home_featured_title">Priporočene vsebine</string>
+    <string name="home_categories_title">Kategorije vsebin</string>
+
+    <!-- Detail Activity -->
+    <string name="detail_category_label">Kategorija:</string>
+    <string name="detail_rating_label">Ocena/Zahtevnost:</string>
+    <string name="detail_description_header">Opis podrobnosti</string>
+    <string name="detail_extra_header">Taktične opombe in podrobnosti</string>
+
+    <!-- Form Activity -->
+    <string name="form_title_add">Dodaj nov odbojkarski element</string>
+    <string name="form_title_edit">Uredi odbojkarski element</string>
+    <string name="hint_title">Vnesite naslov/položaj (obvezno)</string>
+    <string name="hint_short_desc">Kratek opis (obvezno)</string>
+    <string name="hint_long_desc">Podrobnejši opis</string>
+    <string name="hint_extra_info">Taktični podatki / opombe</string>
+    <string name="label_category">Kategorija:</string>
+    <string name="label_rating">Zahtevnost / Ocena (1 - 5):</string>
+    <string name="checkbox_featured">Prikaži v vrtiljaku (Izpostavljeno)</string>
+    <string name="btn_save">Shrani</string>
+    <string name="btn_cancel">Prekliči</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">Nastavitve aplikacije</string>
+    <string name="setting_dark_theme">Temna tema (Dark Mode)</string>
+    <string name="setting_default_view">Privzet prikaz seznama (Mreža namesto seznama)</string>
+    <string name="setting_font_size">Velikost pisave</string>
+
+    <!-- Dialogs & Messages -->
+    <string name="dialog_delete_title">Potrditev brisanja</string>
+    <string name="dialog_delete_message">Ali ste prepričani, da želite izbrisati element \"%1$s\"?</string>
+    <string name="btn_delete">Izbriši</string>
+    <string name="msg_item_deleted">Element \"%1$s\" je bil izbrisan.</string>
+    <string name="msg_item_added">Nov element je bil uspešno dodan.</string>
+    <string name="msg_item_updated">Element je bil uspešno posodobljen.</string>
+    <string name="msg_copied">Besedilo je bilo kopirano v odložišče.</string>
+    <string name="msg_validation_error">Prosimo, izpolnite vsa obvezna polja!</string>
+
+    <!-- About Dialog -->
+    <string name="about_dialog_title">O aplikaciji Odbojka Master</string>
+    <string name="about_dialog_message">Aplikacija Odbojka Master v1.0\nAvtor: Študent (Naloga 8 - Uporabniška navigacija)\n\nAplikacija omogoča pregledovanje odbojkarskih vsebin po kategorijah (Igralci, Tehnike, Turnirji), delo z meniji, kontekstnim menijem, navigacijskim predalom ter dodajanje, urejanje, brisanje in deljenje odbojkarskih podatkov.</string>
+
+    <string name="search_hint">Vnesite iskalni niz...</string>
+    <string name="empty_list">Ni najdenih elementov.</string>
+</resources>
